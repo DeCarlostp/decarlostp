@@ -14,7 +14,7 @@ I'm an IT student at Griffith University (Networks and Cybersecurity), building 
 - **[Bank reconciliation tool](https://decarlostp.github.io/work/reconciliation)**: matches a ledger to the bank, with $0.00 unexplained on synthetic data.
 - **[Credit Dragon](https://decarlostp.github.io/work/credit-dragon)**: team-built credit coach, Westpac Innovation & Coding Competition 2026 finalist.
 
-More on [my site](https://decarlostp.github.io): deCarlos Kitchen and an ANZ settlement case study.
+More on [my site](https://decarlostp.github.io): deCarlos Kitchen and a settlement security concept from the ANZ Cyber Crime Challenge.
 
 ## Skills
 
