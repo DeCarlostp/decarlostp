@@ -10,7 +10,7 @@ I'm an IT student at Griffith University (Networks and Cybersecurity), building 
 
 ## Featured projects
 
-- **[Databricks finance pipeline](https://decarlostp.github.io/work/databricks-pipeline)**: loads 8,579 Queensland Government contract records into gold tables that reconcile to the cent.
+- **[Databricks finance pipeline](https://decarlostp.github.io/work/databricks-pipeline)**: loads 8,579 Queensland Government contract records, with gold tables that reconcile to the cent.
 - **[Bank reconciliation tool](https://decarlostp.github.io/work/reconciliation)**: matches a ledger to the bank, with $0.00 unexplained on synthetic data.
 - **[Credit Dragon](https://decarlostp.github.io/work/credit-dragon)**: team-built credit coach, Westpac Innovation & Coding Competition 2026 finalist.
 
