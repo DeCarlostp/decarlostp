@@ -18,14 +18,14 @@ More on [my site](https://decarlostp.github.io): deCarlos Kitchen and a settleme
 
 ## Skills
 
-![SQL](https://img.shields.io/badge/SQL-3A3A3C?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3A3A3C?style=flat-square)
-![PySpark](https://img.shields.io/badge/PySpark-3A3A3C?style=flat-square)
-![Databricks](https://img.shields.io/badge/Databricks-3A3A3C?style=flat-square)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-3A3A3C?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-3A3A3C?style=flat-square)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-3A3A3C?style=flat-square)
-![pytest](https://img.shields.io/badge/pytest-3A3A3C?style=flat-square)
+![SQL](assets/badges/sql.svg)
+![Python](assets/badges/python.svg)
+![PySpark](assets/badges/pyspark.svg)
+![Databricks](assets/badges/databricks.svg)
+![Google Cloud](assets/badges/google-cloud.svg)
+![Docker](assets/badges/docker.svg)
+![GitHub Actions](assets/badges/github-actions.svg)
+![pytest](assets/badges/pytest.svg)
 
 ## Contact
 
